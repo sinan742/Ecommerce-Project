@@ -1,0 +1,104 @@
+.empty{
+    display: flex;
+    justify-content: center;
+
+}
+.itemcartdiv{
+    display: flex;
+    justify-content: center;
+}
+.cartdiv{
+    display: flex;
+    padding: 5px;
+    justify-content: space-evenly;
+    background-color: rgb(206, 204, 203);
+    border: 1px solid gray;
+    width: 1200px;
+    height: 120px;
+    border-radius: 10px;
+    margin-top: 15px;
+    margin-left: 20px;
+}
+.crtimg{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.itemimg{
+    width: 100px;
+    border-radius: 10px;
+
+}
+.crtname{
+    align-items: center;
+    
+}
+.crtbutton{
+    display: flex;
+    width: 100px;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+}
+.crtdlt{
+    background-color: rgb(235, 9, 9);
+    
+}
+.crtdlt:hover{
+    background-color: rgb(241, 74, 74);
+}
+.qbutt{
+    width: 100px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 13px;
+}
+.quantity-controls{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    
+}
+.outersummary{
+    display: flex;
+    justify-content: center;
+}
+.order-summary{
+    margin-top: 2rem;
+    background-color: beige;
+    color: black;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid gray;
+    width: 50%;
+
+}
+.summary-title{
+    font-size: 1.5rem;
+    font-weight: bold;
+
+}
+.summary-row,.summary-total{
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem 0;
+}
+.summary-total{
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+.summary-divider{
+    border-color: aqua;
+}
+.chechout-button{
+    width: 90%;
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 0.75rem;
+    font-weight: bold;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+

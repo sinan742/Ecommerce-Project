@@ -1,0 +1,21 @@
+
+.dtlimg{
+    width: 250px;
+}
+.outerdetails{
+    display: flex;
+    justify-content: center;
+}
+.product-detail-container{
+    background-color: whitesmoke;
+    color: black;
+    width: 1000px;
+    margin-top: 20px;
+    margin-left: 20px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.bt-add-cart{
+    display: flex;
+    justify-content: center;
+}

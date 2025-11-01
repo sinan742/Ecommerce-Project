@@ -1,0 +1,22 @@
+.profile{
+    color:black;
+    background-color: azure;
+    width: max-content;
+    padding: 20px;
+    align-items: center;
+    border-radius: 10px;
+}
+.outerprof{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+.logoutbut{
+    width: 150px;
+    
+}
+.logoutdiv{
+    display: flex;
+    justify-content: center;
+}

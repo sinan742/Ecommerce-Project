@@ -1,0 +1,26 @@
+.navapp{
+    display: flex;
+    align-items: center;
+    height: 50px;
+    background-color:black;
+    color: white;
+    font-size: larger;
+    justify-content: space-evenly;
+    box-shadow: 10px;
+}
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.content{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+.contentsec{
+    display: flex;
+    align-items: center;
+    gap: 40px
+}
+
+

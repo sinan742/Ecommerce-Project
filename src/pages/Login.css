@@ -1,0 +1,57 @@
+.logbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+
+
+}
+
+.login {
+    background: beige;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 150%;
+    width: 290px;
+    height: 380px;
+}
+
+.head {
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+
+.butlog {
+    width: 95%;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 4px;
+    background-color: black;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+}
+
+.err {
+    color: red;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+.regnow{
+    margin-top: 10px;
+    background-color: rgb(14, 221, 14);
+}
+.regnow:hover{
+    background-color: green;
+}

@@ -1,0 +1,79 @@
+
+    
+body{
+    background-image: url("https://i.etsystatic.com/23334810/r/il/00f6c0/2322107616/il_fullxfull.2322107616_lifp.jpg");
+    background-color: aliceblue;
+}
+.homecontent{
+    color: white;
+    margin-top: 70px;
+    margin-left: 30px;
+
+}
+.homediv{
+    align-items: center;
+    width: 780px;
+    height: 260px;
+    padding: 10px;
+    background-color: rgba(28, 31, 31, 0.5);
+    border-radius: 10px;
+    transition: transform 1s linear;
+     backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.homediv:hover{
+  transform: translateY(-10px) ;
+}
+.htitle{
+    font-size: xx-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.shopnow{
+    margin-top: 10px;
+    width: 100px;
+    height: 40px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+.shopdiv{
+    display: flex;
+}
+.shopnow:hover{
+    background-color: rgb(94, 90, 90);
+    color: white;
+}
+.himgdiv{
+   display: flex;
+   margin-top: 20px;
+   justify-content: space-around;
+   justify-content: center;
+   gap: 10px;
+}
+
+.prhdiv{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    gap: 10px;
+    height: 400px;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+     background-color: rgba(28, 31, 31, 0.5);
+    border-radius: 10px;
+    transition: transform 1s linear;
+     backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+
+}
+.prhmain:hover{
+transform: translateY(-10px) ;
+}
+.prhmain{
+     transition: transform 1s linear;
+}
